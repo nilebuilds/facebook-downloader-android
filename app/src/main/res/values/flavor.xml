@@ -1,0 +1,7 @@
+<resources>
+    <color name="brand">#1877F2</color>
+    <string name="app_name">تنزيل من فيسبوك</string>
+    <string name="subtitle">الصق رابط الفيديو العام وحمّله على جهازك</string>
+    <string name="link_hint">https://fb.watch/...</string>
+    <string name="note">بينزّل الفيديوهات العامة بس (watch وreel وvideos وfb.watch). الفيديوهات الخاصة مش هتنزل.</string>
+</resources>
